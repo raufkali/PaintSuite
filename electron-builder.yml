@@ -1,0 +1,28 @@
+appId: com.problos.paintsuite
+productName: PaintSuite by Problos
+copyright: Copyright © Problos
+directories:
+  output: release
+files:
+  - electron/**/*
+  - dist/**/*
+  - package.json
+extraResources:
+  - from: dist-server
+    to: dist-server
+    filter:
+      - '**/*'
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: PaintSuite-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: PaintSuite
+  deleteAppDataOnUninstall: false

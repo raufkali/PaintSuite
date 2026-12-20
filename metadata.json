@@ -1,0 +1,6 @@
+{
+  "name": "PaintSuite by Problos",
+  "description": "Offline-first paint shop inventory, Khata ledger, invoicing, and financial management desktop application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
